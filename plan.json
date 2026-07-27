@@ -1,0 +1,285 @@
+{
+  "race_date": "2027-03-07",
+  "race_name": "LA Marathon 2027",
+  "weeks": [
+    {
+      "week": 1,
+      "start_date": "2026-08-03",
+      "end_date": "2026-08-09",
+      "phase": "Reactivation",
+      "target_long_run_km": 10,
+      "target_weekly_km": 16,
+      "notes": "Tue: 6km easy/steady. Sun: 10km steady long run (optional Sat 3-5km shakeout while free)"
+    },
+    {
+      "week": 2,
+      "start_date": "2026-08-10",
+      "end_date": "2026-08-16",
+      "phase": "Reactivation",
+      "target_long_run_km": 11,
+      "target_weekly_km": 17,
+      "notes": "Tue: 6km easy/steady. Sun: 11km steady long run (optional Sat 3-5km shakeout while free)"
+    },
+    {
+      "week": 3,
+      "start_date": "2026-08-17",
+      "end_date": "2026-08-23",
+      "phase": "Reactivation",
+      "target_long_run_km": 12,
+      "target_weekly_km": 19,
+      "notes": "Tue: 7km easy/steady. Sun: 12km steady long run (optional Sat 3-5km shakeout while free)"
+    },
+    {
+      "week": 4,
+      "start_date": "2026-08-24",
+      "end_date": "2026-08-30",
+      "phase": "Reactivation",
+      "target_long_run_km": 10,
+      "target_weekly_km": 16,
+      "notes": "Tue: 6km easy/steady. Sun: 10km steady long run (optional Sat 3-5km shakeout while free)"
+    },
+    {
+      "week": 5,
+      "start_date": "2026-08-31",
+      "end_date": "2026-09-06",
+      "phase": "Base Building",
+      "target_long_run_km": 11,
+      "target_weekly_km": 16,
+      "notes": "Tue: 5km easy + 4-6x strides. Sun: 11km steady long run"
+    },
+    {
+      "week": 6,
+      "start_date": "2026-09-07",
+      "end_date": "2026-09-13",
+      "phase": "Base Building",
+      "target_long_run_km": 13,
+      "target_weekly_km": 19,
+      "notes": "Tue: 6km easy + 4-6x strides. Sun: 13km steady long run"
+    },
+    {
+      "week": 7,
+      "start_date": "2026-09-14",
+      "end_date": "2026-09-20",
+      "phase": "Base Building",
+      "target_long_run_km": 15,
+      "target_weekly_km": 22,
+      "notes": "Tue: 7km easy + 4-6x strides. Sun: 15km steady long run"
+    },
+    {
+      "week": 8,
+      "start_date": "2026-09-21",
+      "end_date": "2026-09-27",
+      "phase": "Base Building",
+      "target_long_run_km": 11,
+      "target_weekly_km": 16,
+      "notes": "Tue: 5km easy + 4-6x strides. Sun: 11km steady long run"
+    },
+    {
+      "week": 9,
+      "start_date": "2026-09-28",
+      "end_date": "2026-10-04",
+      "phase": "Base Building",
+      "target_long_run_km": 16,
+      "target_weekly_km": 23,
+      "notes": "Tue: 7km easy + 4-6x strides. Sun: 16km steady long run"
+    },
+    {
+      "week": 10,
+      "start_date": "2026-10-05",
+      "end_date": "2026-10-11",
+      "phase": "Base Building",
+      "target_long_run_km": 18,
+      "target_weekly_km": 26,
+      "notes": "Tue: 8km easy + 4-6x strides. Sun: 18km steady long run"
+    },
+    {
+      "week": 11,
+      "start_date": "2026-10-12",
+      "end_date": "2026-10-18",
+      "phase": "Base Building",
+      "target_long_run_km": 20,
+      "target_weekly_km": 29,
+      "notes": "Tue: 9km easy + 4-6x strides. Sun: 20km steady long run"
+    },
+    {
+      "week": 12,
+      "start_date": "2026-10-19",
+      "end_date": "2026-10-25",
+      "phase": "Base Building",
+      "target_long_run_km": 15,
+      "target_weekly_km": 22,
+      "notes": "Tue: 7km easy + 4-6x strides. Sun: 15km steady long run"
+    },
+    {
+      "week": 13,
+      "start_date": "2026-10-26",
+      "end_date": "2026-11-01",
+      "phase": "Marathon-Specific",
+      "target_long_run_km": 21,
+      "target_weekly_km": 30,
+      "notes": "Tue: 9km tempo/marathon-pace intervals. Sun: 21km long run"
+    },
+    {
+      "week": 14,
+      "start_date": "2026-11-02",
+      "end_date": "2026-11-08",
+      "phase": "Marathon-Specific",
+      "target_long_run_km": 23,
+      "target_weekly_km": 33,
+      "notes": "Tue: 10km tempo/marathon-pace intervals. Sun: 23km long run"
+    },
+    {
+      "week": 15,
+      "start_date": "2026-11-09",
+      "end_date": "2026-11-15",
+      "phase": "Marathon-Specific",
+      "target_long_run_km": 16,
+      "target_weekly_km": 23,
+      "notes": "Tue: 7km tempo/marathon-pace intervals. Sun: 16km long run"
+    },
+    {
+      "week": 16,
+      "start_date": "2026-11-16",
+      "end_date": "2026-11-22",
+      "phase": "Marathon-Specific",
+      "target_long_run_km": 25,
+      "target_weekly_km": 36,
+      "notes": "Tue: 11km tempo/marathon-pace intervals. Sun: 25km long run"
+    },
+    {
+      "week": 17,
+      "start_date": "2026-11-23",
+      "end_date": "2026-11-29",
+      "phase": "Marathon-Specific",
+      "target_long_run_km": 27,
+      "target_weekly_km": 39,
+      "notes": "Tue: 12km tempo/marathon-pace intervals. Sun: 27km long run"
+    },
+    {
+      "week": 18,
+      "start_date": "2026-11-30",
+      "end_date": "2026-12-06",
+      "phase": "Marathon-Specific",
+      "target_long_run_km": 19,
+      "target_weekly_km": 28,
+      "notes": "Tue: 9km tempo/marathon-pace intervals. Sun: 19km long run"
+    },
+    {
+      "week": 19,
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-13",
+      "phase": "Marathon-Specific",
+      "target_long_run_km": 29,
+      "target_weekly_km": 42,
+      "notes": "Tue: 13km tempo/marathon-pace intervals. Sun: 29km long run"
+    },
+    {
+      "week": 20,
+      "start_date": "2026-12-14",
+      "end_date": "2026-12-20",
+      "phase": "Marathon-Specific",
+      "target_long_run_km": 31,
+      "target_weekly_km": 45,
+      "notes": "Tue: 14km tempo/marathon-pace intervals. Sun: 31km long run"
+    },
+    {
+      "week": 21,
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-27",
+      "phase": "Peak",
+      "target_long_run_km": 22,
+      "target_weekly_km": 32,
+      "notes": "Tue: 10km tempo incl. threshold work. Sun: 22km long run w/ last 6-10km at marathon pace"
+    },
+    {
+      "week": 22,
+      "start_date": "2026-12-28",
+      "end_date": "2027-01-03",
+      "phase": "Peak",
+      "target_long_run_km": 32,
+      "target_weekly_km": 46,
+      "notes": "Tue: 14km tempo incl. threshold work. Sun: 32km long run w/ last 6-10km at marathon pace"
+    },
+    {
+      "week": 23,
+      "start_date": "2027-01-04",
+      "end_date": "2027-01-10",
+      "phase": "Peak",
+      "target_long_run_km": 24,
+      "target_weekly_km": 35,
+      "notes": "Tue: 11km tempo incl. threshold work. Sun: 24km long run w/ last 6-10km at marathon pace"
+    },
+    {
+      "week": 24,
+      "start_date": "2027-01-11",
+      "end_date": "2027-01-17",
+      "phase": "Peak",
+      "target_long_run_km": 32,
+      "target_weekly_km": 46,
+      "notes": "Tue: 14km tempo incl. threshold work. Sun: 32km long run w/ last 6-10km at marathon pace"
+    },
+    {
+      "week": 25,
+      "start_date": "2027-01-18",
+      "end_date": "2027-01-24",
+      "phase": "Peak",
+      "target_long_run_km": 18,
+      "target_weekly_km": 26,
+      "notes": "Tue: 8km tempo incl. threshold work. Sun: 18km long run w/ last 6-10km at marathon pace"
+    },
+    {
+      "week": 26,
+      "start_date": "2027-01-25",
+      "end_date": "2027-01-31",
+      "phase": "Peak",
+      "target_long_run_km": 32,
+      "target_weekly_km": 46,
+      "notes": "Tue: 14km tempo incl. threshold work. Sun: 32km long run w/ last 6-10km at marathon pace"
+    },
+    {
+      "week": 27,
+      "start_date": "2027-02-01",
+      "end_date": "2027-02-07",
+      "phase": "Peak",
+      "target_long_run_km": 14,
+      "target_weekly_km": 20,
+      "notes": "Tue: 6km tempo incl. threshold work. Sun: 14km long run w/ last 6-10km at marathon pace"
+    },
+    {
+      "week": 28,
+      "start_date": "2027-02-08",
+      "end_date": "2027-02-14",
+      "phase": "Taper",
+      "target_long_run_km": 24,
+      "target_weekly_km": 34,
+      "notes": "Tue: 10km w/ marathon-pace strides. Sun: 24km easy/moderate long run"
+    },
+    {
+      "week": 29,
+      "start_date": "2027-02-15",
+      "end_date": "2027-02-21",
+      "phase": "Taper",
+      "target_long_run_km": 16,
+      "target_weekly_km": 22,
+      "notes": "Tue: 6km w/ marathon-pace strides. Sun: 16km easy/moderate long run"
+    },
+    {
+      "week": 30,
+      "start_date": "2027-02-22",
+      "end_date": "2027-02-28",
+      "phase": "Taper",
+      "target_long_run_km": 10,
+      "target_weekly_km": 14,
+      "notes": "Tue: 4km w/ marathon-pace strides. Sun: 10km easy/moderate long run"
+    },
+    {
+      "week": 31,
+      "start_date": "2027-03-01",
+      "end_date": "2027-03-07",
+      "phase": "Taper",
+      "target_long_run_km": 6,
+      "target_weekly_km": null,
+      "notes": "Tue: 3km easy shakeout w/ strides. Fri: 20min easy jog. RACE DAY Sun Mar 7: Marathon 42.2km"
+    }
+  ]
+}

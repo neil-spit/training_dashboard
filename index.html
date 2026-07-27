@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LA Marathon 2027 Training Dashboard</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>LA Marathon 2027 &mdash; Training Dashboard</h1>
+    <p id="countdown" class="subtitle">Loading countdown...</p>
+  </header>
+
+  <section class="summary-cards" id="summaryCards"></section>
+
+  <section class="chart-section">
+    <h2>Weekly Mileage: Planned vs Actual</h2>
+    <canvas id="weeklyChart" height="120"></canvas>
+  </section>
+
+  <section class="chart-section">
+    <h2>Long Run Progress</h2>
+    <canvas id="longRunChart" height="120"></canvas>
+  </section>
+
+  <section class="chart-section">
+    <h2>This Week</h2>
+    <div id="thisWeekBox" class="this-week-box"></div>
+  </section>
+
+  <section class="chart-section">
+    <h2>Recent Activities</h2>
+    <table id="activityTable">
+      <thead>
+        <tr><th>Date</th><th>Name</th><th>Type</th><th>Distance (km)</th><th>Pace (min/km)</th><th>Avg HR</th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <footer>
+    <p id="lastUpdated"></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

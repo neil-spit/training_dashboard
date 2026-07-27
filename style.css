@@ -1,0 +1,52 @@
+
+:root {
+  --bg: #0f1117;
+  --card-bg: #1a1d27;
+  --accent: #ff6b35;
+  --accent2: #4dabf7;
+  --text: #e8e9ed;
+  --text-dim: #9a9ea8;
+  --border: #2a2d3a;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  padding: 24px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+header { margin-bottom: 24px; }
+h1 { font-size: 1.6rem; margin-bottom: 4px; }
+.subtitle { color: var(--accent); font-weight: 600; font-size: 1rem; }
+.summary-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+  margin-bottom: 32px;
+}
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px;
+  text-align: center;
+}
+.card .value { font-size: 1.6rem; font-weight: 700; color: var(--accent2); }
+.card .label { font-size: 0.8rem; color: var(--text-dim); margin-top: 4px; }
+.chart-section {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+.chart-section h2 { font-size: 1.05rem; margin-top: 0; margin-bottom: 16px; }
+.this-week-box { font-size: 0.95rem; line-height: 1.6; color: var(--text-dim); }
+.this-week-box strong { color: var(--text); }
+table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--border); }
+th { color: var(--text-dim); font-weight: 600; }
+footer { text-align: center; color: var(--text-dim); font-size: 0.8rem; margin-top: 20px; }
